@@ -1,0 +1,17 @@
+Data Analyst
+
+We are looking for a Data Analyst who can turn raw data into clear business insights. The role requires strong Python, SQL, Excel, Pandas, and statistics skills. You will build dashboards in Tableau or Power BI, clean large datasets, create visualizations, and communicate findings to product and operations teams.
+
+Responsibilities:
+- Build recurring dashboards and ad hoc reports for stakeholders.
+- Clean, transform, and validate data using SQL and Python.
+- Analyze customer behavior, product usage, and sales trends.
+- Present insights with clear charts, business context, and measurable recommendations.
+- Partner with data engineering teams on ETL quality checks.
+
+Preferred skills:
+- Python, SQL, Pandas, NumPy, Excel
+- Tableau or Power BI
+- Statistics and A/B Testing
+- Data Cleaning and Data Visualization
+- Git and basic database knowledge
